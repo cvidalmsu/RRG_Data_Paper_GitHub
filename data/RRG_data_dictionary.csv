@@ -1,0 +1,34 @@
+file,column,description,allowed_values_or_format
+RRG_indicators.csv,row_id,Unique integer row identifier,Integer
+RRG_indicators.csv,study_id,Short code identifying the source study,S1_Ecuador; S2_UN_ChildRightToPlay; S3_Tanzania; S4_Malaysia_Indonesia; S5_Colombia
+RRG_indicators.csv,country_context,National or multi-national setting of the source study,Free text
+RRG_indicators.csv,source_short,Short author-year label for the source,Free text
+RRG_indicators.csv,source_full_citation,Full bibliographic citation of the source publication,Free text
+RRG_indicators.csv,source_doi,DOI of the source publication where available,DOI string or blank
+RRG_indicators.csv,design,Research design of the source study,Free text
+RRG_indicators.csv,sample_description,Description of the source study's sample or population,Free text
+RRG_indicators.csv,sample_size,Reported sample size (N) of the source study where available,Integer or blank
+RRG_indicators.csv,domain,Analytical domain assigned to the indicator,rights_awareness; participation; perceived_value; statistical_association; group_comparison; derived_contrast; cross_case
+RRG_indicators.csv,indicator_label,Short machine-readable label for the indicator,snake_case string
+RRG_indicators.csv,indicator_description,Human-readable description of what the indicator measures,Free text
+RRG_indicators.csv,indicator_type,Type of value reported,percentage; correlation; test_statistic; percentage_point_contrast; qualitative_theme
+RRG_indicators.csv,value,Numeric value of the indicator (blank for qualitative_theme rows),Numeric or blank
+RRG_indicators.csv,value_unit,Unit of the reported value,%; rho; U; H; pp; blank
+RRG_indicators.csv,p_value,Reported or implied p-value where available,Numeric or blank (may include < notation as text)
+RRG_indicators.csv,effect_size_estimate,Reconstructed standardized effect size where computed,Numeric or blank
+RRG_indicators.csv,effect_size_method,Formula or method used to reconstruct the effect size,Free text
+RRG_indicators.csv,related_proposition,Governance proposition(s) (P1-P5) the indicator is most relevant to,"Comma-separated subset of P1,P2,P3,P4,P5"
+RRG_indicators.csv,extraction_notes,Coding notes; flags on data quality; caveats,Free text
+RRG_indicators.csv,data_access_date,Date the source value was extracted by the present authors,YYYY-MM-DD
+RRG_cross_case_summary.csv,study_id,Short code identifying the source study,See RRG_indicators.csv
+RRG_cross_case_summary.csv,country_context,National or multi-national setting of the source study,Free text
+RRG_cross_case_summary.csv,source_short,Short author-year label for the source,Free text
+RRG_cross_case_summary.csv,source_doi,DOI of the source publication where available,DOI string or blank
+RRG_cross_case_summary.csv,reported_pattern,One-sentence narrative summary of the recognition-realization or participation gap reported in the source,Free text
+RRG_cross_case_summary.csv,related_proposition,Governance proposition(s) (P1-P5) the pattern supports,"Comma-separated subset of P1,P2,P3,P4,P5"
+RRG_indicators.csv,source_url,Persistent publisher or repository URL used to verify the source,HTTPS URL
+RRG_indicators.csv,value_origin,"Whether the record was reported by the source, derived by the dataset authors, or coded as a qualitative theme",source_reported; author_derived; coded_qualitative_theme
+RRG_indicators.csv,verification_status,Level of source verification completed for the record,Controlled text; see README verification matrix
+RRG_indicators.csv,source_locator,Section-level locator indicating where the supporting evidence appears in the source,Free text
+RRG_cross_case_summary.csv,source_url,Persistent publisher or repository URL used to verify the source,HTTPS URL
+RRG_cross_case_summary.csv,verification_status,Level of source verification completed for the study summary,Controlled text; see README verification matrix

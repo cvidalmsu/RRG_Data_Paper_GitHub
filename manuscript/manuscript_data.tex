@@ -1,0 +1,398 @@
+\documentclass[data,datadescriptor,submit,moreauthors,pdftex]{Definitions/mdpi}
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,array,ragged2e,multirow}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{xurl}
+\setlength{\headheight}{25pt}
+\setlength{\emergencystretch}{2em}
+
+\newcolumntype{L}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{C}[1]{>{\Centering\arraybackslash}p{#1}}
+\newcolumntype{P}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+
+\firstpage{1}
+\makeatletter
+\setcounter{page}{\@firstpage}
+\makeatother
+\pubvolume{1}
+\issuenum{1}
+\articlenumber{0}
+\pubyear{2026}
+\copyrightyear{2026}
+\datereceived{}
+\dateaccepted{}
+\datepublished{}
+\hreflink{https://doi.org/}
+
+\Title{A Provenance-Aware Dataset of Recognition--Realization Gap Indicators for Community Recreation and Cultural Heritage Rights}
+\TitleCitation{A Provenance-Aware Recognition--Realization Gap Dataset}
+
+%=========================================================
+% ORCID
+%=========================================================
+\newcommand{\orcidauthorA}{0009-0001-9825-9154}
+\newcommand{\orcidauthorB}{0009-0005-0289-409X}
+\newcommand{\orcidauthorC}{0009-0004-3377-3824}
+\newcommand{\orcidauthorD}{0009-0003-4335-4706}
+\newcommand{\orcidauthorE}{0009-0004-5971-8428}
+\newcommand{\orcidauthorF}{0000-0002-1600-3447}
+
+%=========================================================
+% AUTHORS
+%=========================================================
+\Author{Sandy Játiva-Aguirre~$^{1}$\orcidA{}, Alba Arcos-Ribadeneira~$^{2}$\orcidB{}, Sara Palacios-Duarte~$^{3}$\orcidC{}, Santiago Tumbaco-Játiva~$^{4}$\orcidD{}, Miguel Vera-Sánchez~$^{5}$\orcidE{} and Cristian Vidal-Silva~$^{6,*}$\orcidF{}}
+
+\AuthorNames{Sandy Játiva-Aguirre, Alba Arcos-Ribadeneira, Sara Palacios-Duarte, Santiago Tumbaco-Játiva, Miguel Vera-Sánchez and Cristian Vidal-Silva}
+
+\AuthorCitation{Játiva-Aguirre, S.; Arcos-Ribadeneira, A.; Palacios-Duarte, S.; Tumbaco-Játiva, S.; Vera-Sánchez, M.; Vidal-Silva, C.}
+
+%=========================================================
+% AFFILIATIONS
+%=========================================================
+\address{%
+$^{1}$ \quad Escuela de Derecho, Facultad de Ciencias Sociales, Educación Comercial y Derecho, Universidad Estatal de Milagro (UNEMI), Cdla. Universitaria Km 1.5 vía Milagro--Km 26, Milagro 091706, Ecuador; sjativaa@unemi.edu.ec (S.J.A.)\\
+
+$^{2}$ \quad Departamento de Ciencias Humanas y Sociales, Universidad de las Fuerzas Armadas ESPE, Av. General Rumiñahui s/n, Sangolquí 171103, Ecuador; amarcos2@espe.edu.ec (A.A.R.)\\
+
+$^{3}$ \quad Facultad de Derecho y Humanidades, Universidad César Vallejo, Av. Alfredo Mendiola 6232, Los Olivos, Lima 15314, Peru; spalaciosdu@ucvvirtual.edu.pe (S.P.D.)\\
+
+$^{4}$ \quad Carrera de Ingeniería en Computación, Facultad de Ingeniería en Electricidad y Computación, Escuela Superior Politécnica del Litoral (ESPOL), Campus Gustavo Galindo, Km 30.5 Vía Perimetral, Guayaquil 090902, Ecuador; santiagotumbaco2000@gmail.com (S.T.J.)\\
+
+$^{5}$ \quad Magíster en Gestión de la Construcción, Facultad de Ingeniería, Negocios y Ciencias Agroambientales, Universidad Viña del Mar, Agua Santa 7055, Viña del Mar 2520000, Chile; mvera@uvm.cl (M.V.S.)\\
+
+$^{6}$ \quad Escuela de Ingeniería, Facultad de Ingeniería y Negocios, Universidad de Las Américas, Manuel Montt 948, Providencia, Santiago 7500975, Chile; cristian.vidal.silva@edu.udla.cl (C.V.S.)%
+}
+
+\corres{Correspondence: cristian.vidal.silva@edu.udla.cl}
+
+\abstract{Formal recognition of recreation, play, and cultural participation does not ensure that people know how to exercise these rights or that institutions translate them into accessible community practice. This data descriptor presents a provenance-aware secondary dataset containing 34 records extracted, reconstructed, or qualitatively coded from five published sources. The resource combines 20 reported percentages, three Spearman correlations, three non-parametric test statistics, four transparent percentage-point contrasts, and four coded cross-case themes. Thirty records originate from a household survey in Pichincha, Ecuador ($N=120$); the remaining records provide documentary or qualitative context from studies concerning United Nations member states, Tanzania ($N=123$), Malaysia and Indonesia ($N=166$), and Colombia. The source designs and measures are intentionally not treated as statistically commensurate. Each row identifies its source, value origin, verification status, section-level locator, extraction note, and, when applicable, reconstruction formula. Programmatic validation checks identifiers, controlled values, missingness rules, and all derived contrasts. In the Ecuadorian source, constitutional recognition exceeded knowledge of specific provisions by 27.5 percentage points, while support for heritage protection exceeded perceived recognition by authorities by 41.7 points. The dataset is intended for auditable secondary analysis, teaching, indicator development, and the design of future harmonized primary studies; it is not a systematic-review corpus or a basis for meta-analysis.}
+
+\dataset{Játiva-Aguirre, S.; Arcos-Ribadeneira, A.; Palacios-Duarte, S.; Tumbaco-Játiva, S.; Vera-Sánchez, M.; Vidal-Silva, C. Recognition--Realization Gap Indicators Dataset for Community Recreation and Cultural Heritage Rights (RRG-Dataset), v1.1, 2026. The submission package contains the three CSV files, validation and analysis scripts, documentation, and the LaTeX source. The final GitHub release should be archived in Zenodo before publication, and the assigned DOI should replace this sentence in the accepted version.}
+
+\datasetlicense{CC BY 4.0 for the dataset's structure, coding scheme, transparent percentage-point contrasts, and reconstructed effect sizes. All extracted factual values remain attributed to their originating publications, identified in the \texttt{source\_\allowbreak full\_\allowbreak citation} and \texttt{source\_\allowbreak doi} columns (Section~\ref{sec:provenance}). The primary Ecuadorian source is distributed under CC~BY-NC-ND~4.0; no verbatim tables, figures, or extended text from that or any other source are reproduced in this dataset or in this descriptor.}
+
+\keyword{right to recreation; legal consciousness; community participation; cultural heritage; comparative dataset; data descriptor; secondary data; data harmonization; effect size reconstruction; open data; reproducibility; Ecuador}
+
+\microtypesetup{expansion=false,protrusion=false}
+\begin{document}
+
+\section{Summary}
+
+International human-rights instruments position rest, leisure, play, cultural participation, recreation, and sport within a broader architecture of dignity and inclusion. The Universal Declaration of Human Rights recognizes the right to rest and leisure in its Article 24 \citep{UN1948UDHR}. The Convention on the Rights of the Child goes further for children specifically, protecting rest, leisure, play, and cultural and artistic life under Article 31 \citep{UN1989CRC,UNCRC2013GC17}, and the Convention on the Rights of Persons with Disabilities requires equal access to cultural life, recreation, leisure, and sport under Article 30 \citep{UN2006CRPD}. Ecuador illustrates the translation of these principles into domestic law: Article 24 of its 2008 Constitution recognizes recreation and leisure, while Article 381 assigns the State responsibility for protecting and coordinating physical culture, a mandate developed further in the Organic Law of Sport, Physical Education and Recreation \citep{EcuadorConstitution2008,EcuadorSportLaw2010}.
+
+None of this guarantees that a right is actually usable. A right can exist on paper without residents knowing its content, without institutions ever assuming a clear share of responsibility for it, and without any channel through which people can act on what they are formally owed. Socio-legal scholarship has a name for this gap: legal consciousness, the ways ordinary people understand, invoke, avoid, or simply never encounter law as they go about daily life \citep{EwickSilbey1998}. The pattern is not specific to recreation. Work on post-separation abuse shows how legal processes can feel entrapping even when protective law is technically in place \citep{Perry2025}; research on anticorruption enforcement traces how legal mobilization depends on who frames a norm and pushes it into practical use, rather than on whether the norm is written down somewhere \citep{Christensen2021}; and a recent account of food communities in Bologna shows local practices becoming policy-relevant only once participants actively claim them \citep{Ghelfi2026}. Closer to the substantive focus of this dataset, recent work in \emph{Social Sciences} finds that rights awareness and mobilization hinge on institutional arrangements and the accessibility of protective frameworks, not on the mere existence of formal guarantees \citep{NestorovicClaes2026,Gledhill2026}.
+
+Evidence relevant to this recognition--realization gap is dispersed across studies that differ in design, population, measurement, and reporting format. A household survey on recreation-rights awareness in Pichincha, Ecuador \citep{JativaAguirre2025}, a documentary analysis of the child's right to play across United Nations member states \citep{PayaRicoBantula2021}, an institutional study of intangible cultural heritage safeguarding in Tanzania \citep{Bigambo2020}, a youth survey on traditional-games heritage in Malaysia and Indonesia \citep{AbdullRahman2025}, and a qualitative study of community sport co-production in Colombia \citep{PoncianoNunez2024} each report a relevant contrast between recognition or valuation and actionable knowledge, organized participation, or institutional translation. Reusing these findings currently requires consulting each publication separately. The resource released here places selected indicators and explicitly coded themes in a common, tidy structure so that users can filter them by domain, trace them to their sources, and reproduce the derived quantities. A common schema improves discoverability and auditability; it does not make the underlying measures statistically equivalent.
+
+Compiling secondary evidence into an open, well-documented dataset expands the ways in which the material can be inspected and reused. Openly shared data tend to receive more citations than otherwise comparable closed data \citep{PiwowarVision2013}, although useful sharing requires documentation and curation that academic incentives do not always reward \citep{Borgman2012}. Clear records of dataset contents and construction can turn a private working file into a reusable research object \citep{Michener2015}, while the broader reproducibility movement has made such transparency an increasingly important expectation \citep{Munafo2017}. The present resource applies the FAIR principles--findability, accessibility, interoperability, and reusability--within the limits of a compilation derived from published secondary sources \citep{Wilkinson2016FAIR}. It follows tidy-data conventions \citep{Wickham2014TidyData}, records provenance at row level, and documents the coding decisions needed to extend or independently audit the resource.
+
+The coding scheme used to structure the dataset is derived from an integrated rights-implementation framework (Figure~\ref{fig:framework}) linking normative recognition, institutional translation, community enactment, and perceived social and cultural value, with rights awareness and participation depth as connecting mechanisms \citep{EwickSilbey1998,Klinenberg2018,LathamLayton2019,Arnstein1969,Cornwall2008,Bovaird2007,UNESCO2003ICH}. The framework is formalized into five testable propositions (Table~\ref{tab:propositions}) that describe recurring gaps and a plausible moderating mechanism rather than a single causal pathway; each dataset row is tagged with the proposition(s) it is most relevant to, so that the dataset can support future hypothesis testing with new primary data.
+
+\begin{figure}[H]
+\centering
+\resizebox{0.85\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily,>=Latex,
+box/.style={rectangle,rounded corners=3pt,draw=black,thick,text width=10.4cm,minimum height=1.05cm,align=center,fill=gray!6},
+obs/.style={rectangle,rounded corners=3pt,draw=black,thick,text width=10.4cm,minimum height=1.05cm,align=center,fill=gray!14},
+arr/.style={->,thick},
+feedback/.style={->,thick,dashed}]
+\node[box] (law) {\textbf{1. Normative recognition}\\International standards, constitutional guarantees, and statutory provisions};
+\node[box,below=0.80cm of law] (inst) {\textbf{2. Institutional translation}\\Assigned responsibilities, communication, resources, service standards, and continuity};
+\node[obs,below=0.80cm of inst] (enact) {\textbf{3. Community enactment}\\Attendance, recurrent involvement, organization, leadership, and co-production};
+\node[obs,below=0.80cm of enact] (value) {\textbf{4. Perceived social and cultural value}\\Identity, inclusion, intergenerational relations, belonging, heritage, and citizenship};
+\draw[arr] (law) -- node[right]{\small rights awareness and actionable knowledge} (inst);
+\draw[arr] (inst) -- node[right]{\small accessible and culturally relevant provision} (enact);
+\draw[arr] (enact) -- node[right]{\small experience, interaction, and participation depth} (value);
+\draw[feedback] ([xshift=-0.20cm]value.west) .. controls +(-2.0,0) and +(-2.0,0) .. node[left,align=center]{\small community feedback\\\small and accountability} ([xshift=-0.20cm]inst.west);
+\node[draw=black,dashed,rounded corners=5pt,fit=(law)(inst)(enact)(value),inner xsep=0.45cm,inner ysep=0.35cm] (frame) {};
+\node[below=0.18cm of frame.south,align=center,text width=11.0cm] {\textbf{Cross-cutting conditions:} accessibility, institutional capacity, territorial equity, cultural relevance, and sustained public support};
+\end{tikzpicture}%
+}
+\caption{Integrated rights-implementation framework used to define the \texttt{domain} field of the dataset. Shaded boxes correspond most directly to the published survey dimensions coded in the Ecuadorian records. The framework extends beyond the measured variables and should be interpreted analytically rather than causally.}
+\label{fig:framework}
+\end{figure}
+
+\begin{table}[H]
+\caption{Testable propositions formalized from the framework in Figure~\ref{fig:framework}. Each dataset row is tagged with the proposition(s) it is most relevant to via the \texttt{related\_\allowbreak proposition} column.}
+\label{tab:propositions}
+\begin{tabularx}{\linewidth}{C{1.1cm}L}
+\toprule
+\textbf{ID} & \textbf{Proposition} \\
+\midrule
+P1 & \emph{Recognition--awareness gap.} The proportion recognizing a right in general constitutional or normative terms will exceed the proportion reporting actionable knowledge of the specific provisions, responsible institutions, or claim channels. \\
+P2 & \emph{Awareness--participation link.} Actionable rights awareness will be positively associated with recurrent (rather than one-time) participation, net of general recognition. \\
+P3 & \emph{Participation gradient.} The proportion reporting organizational or co-production roles will be smaller than the proportion reporting attendance-only participation, more so where institutional communication and resourcing are weaker. \\
+P4 & \emph{Valuation--recognition gap.} Community valuation of a practice as cultural or social heritage will exceed perceived institutional recognition of that practice as a protected right. \\
+P5 & \emph{Institutional translation as moderator.} The size of the gaps in P1--P4 will be smaller where institutional translation is more developed, independent of the strength of normative recognition itself. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The \texttt{perceived\_value} domain leans on the UNESCO safeguarding framework, which places communities and practitioners at the center of identifying and transmitting intangible heritage rather than treating it as a fixed artifact to be catalogued from above \citep{UNESCO2003ICH}. Comparative legal scholarship suggests this is a structural tension, not an Ecuadorian peculiarity: an analysis of Irish and international law on climate change finds that safeguarding measures for indigenous intangible heritage often stay disconnected from the environmental pressures that most directly threaten the knowledge they are supposed to protect \citep{Higgins2022}, and a parallel study of Saudi Arabian law reaches a similar conclusion for legal frameworks built primarily around tangible, codified heritage \citep{Alshehaby2024}. Neither study measures the same survey items coded here, so neither is treated as a numeric record in the dataset, but both help explain why a heritage-valuation indicator and an institutional-recognition indicator can diverge even when a society genuinely values a practice.
+
+\textbf{Full disclosure of provenance.} The Ecuadorian records in this dataset are extracted from the article by Sandy Elisa Játiva Aguirre, Nelson Fernando Rojas Barros, and Ronald Xavier Alvarado Palma, ``Garantías constitucionales del derecho en el formato de los juegos recreativos en la comunidad: Caso Ecuador,'' published in \emph{Retos}, volume 69, pages 1427--1436, in 2025 (DOI: 10.47197/retos.v69.116919), distributed under CC~BY-NC-ND~4.0 \citep{JativaAguirre2025}. This dataset does not reproduce that article's tables, figures, item matrices, or extended text; it records selected published aggregate percentages and test statistics as individually cited, discrete data values, together with newly derived percentage-point contrasts and reconstructed effect sizes computed by the present authors from the source article's own reported statistics. The present authors did not access any participant-level dataset, item-level record, or original analysis syntax for this or any of the other four source studies. Section~\ref{sec:provenance} details the boundary between citation and adaptation for every source.
+
+No project or prior publication is currently based on this dataset; the present descriptor is its first release. The dataset is intended to support future testing of the propositions in Table~\ref{tab:propositions} with new, harmonized, cross-national primary data, and to serve as a compact, citable resource for comparative teaching examples in socio-legal and public-policy methods courses.
+
+\section{Data Description}
+\label{sec:datadescription}
+
+The deposited resource consists of three plain-text, UTF-8-encoded, comma-separated files, organized following tidy-data conventions--one row per observation, one column per variable, one file per observational unit \citep{Wickham2014TidyData}--and described in Table~\ref{tab:filelist}. All three open in any spreadsheet application, in \texttt{R}, or in \texttt{Python}/\texttt{pandas} without further preprocessing.
+
+\begin{table}[H]
+\caption{Files comprising the RRG-Dataset (Supplementary Materials S1--S3).}
+\label{tab:filelist}
+\begin{tabularx}{\linewidth}{P{3.6cm}C{1.6cm}C{1.6cm}L}
+\toprule
+\textbf{File} & \textbf{Rows} & \textbf{Columns} & \textbf{Content} \\
+\midrule
+\texttt{RRG\_\allowbreak indicators.csv} & 34 & 25 & Tidy, long-format table of every coded indicator, including row-level provenance and verification fields. \\
+\texttt{RRG\_\allowbreak cross\_\allowbreak case\_\allowbreak summary.csv} & 5 & 8 & One row per source study, including source and verification information. \\
+\texttt{RRG\_\allowbreak data\_\allowbreak dictionary.csv} & 33 & 4 & Column-by-column data dictionary for the two data files above. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\texttt{RRG\_\allowbreak indicators.csv} is the primary file. Table~\ref{tab:columns} summarizes its 25 columns, grouped by function; the full definition of every column, including allowed values, is given in \texttt{RRG\_\allowbreak data\_\allowbreak dictionary.csv} (Supplementary Materials S3). Table~\ref{tab:domaincounts} reports the number of records per \texttt{domain} value.
+
+\begin{table}[H]
+\caption{Column groups in \texttt{RRG\_\allowbreak indicators.csv} (25 columns total). Full definitions are in \texttt{RRG\_\allowbreak data\_\allowbreak dictionary.csv}.}
+\label{tab:columns}
+\begin{tabularx}{\linewidth}{P{3.3cm}L}
+\toprule
+\textbf{Column group} & \textbf{Columns} \\
+\midrule
+Record identifier & row\_\allowbreak id \\
+Study identity and design & study\_\allowbreak id, country\_\allowbreak context, source\_\allowbreak short, source\_\allowbreak full\_\allowbreak citation, source\_\allowbreak doi, design, sample\_\allowbreak description, sample\_\allowbreak size \\
+Indicator classification & domain (Figure~\ref{fig:framework}), indicator\_\allowbreak label, indicator\_\allowbreak description, indicator\_\allowbreak type, related\_\allowbreak proposition (Table~\ref{tab:propositions}) \\
+Indicator value & value, value\_\allowbreak unit, p\_\allowbreak value, effect\_\allowbreak size\_\allowbreak estimate, effect\_\allowbreak size\_\allowbreak method \\
+Curation metadata & extraction\_\allowbreak notes, data\_\allowbreak access\_\allowbreak date \\
+Provenance and audit & source\_\allowbreak url, value\_\allowbreak origin, verification\_\allowbreak status, source\_\allowbreak locator \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\caption{Record counts by domain in \texttt{RRG\_\allowbreak indicators.csv} ($n=34$ rows total).}
+\label{tab:domaincounts}
+\begin{tabularx}{\linewidth}{LC{2.2cm}L}
+\toprule
+\textbf{Domain} & \textbf{Records} & \textbf{Source of records} \\
+\midrule
+rights\_\allowbreak awareness & 7 & Ecuador (S1) \\
+participation & 6 & Ecuador (S1) \\
+perceived\_\allowbreak value & 7 & Ecuador (S1) \\
+statistical\_\allowbreak association & 3 & Ecuador (S1) \\
+group\_\allowbreak comparison & 3 & Ecuador (S1) \\
+derived\_\allowbreak contrast & 4 & Ecuador (S1), computed by the present authors \\
+cross\_\allowbreak case & 4 & UN member states (S2), Tanzania (S3), Malaysia/Indonesia (S4), Colombia (S5) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Table~\ref{tab:selectedresults} reproduces, as a preview, the 20 published percentage-type indicators and 4 derived percentage-point contrasts coded from the Ecuadorian source \citep{JativaAguirre2025}; these correspond to the \texttt{rights\_\allowbreak awareness}, \texttt{participation}, \texttt{perceived\_\allowbreak value}, and \texttt{derived\_\allowbreak contrast} domain records in \texttt{RRG\_\allowbreak indicators.csv}.
+
+\begin{table}[H]
+\caption{Preview of published Ecuadorian indicators and derived percentage-point contrasts coded in \texttt{RRG\_\allowbreak indicators.csv} ($N=120$).}
+\label{tab:selectedresults}
+\begin{tabularx}{\linewidth}{P{3.0cm}L C{2.0cm} L}
+\toprule
+\textbf{Domain} & \textbf{Indicator} & \textbf{Value} & \textbf{Interpretation} \\
+\midrule
+rights\_\allowbreak awareness & Recreation is recognized as a constitutional right. & 62.5\% & General symbolic recognition. \\
+rights\_\allowbreak awareness & Knows the specific constitutional provisions. & 35.0\% & More actionable legal knowledge. \\
+rights\_\allowbreak awareness & Participated in workshops or talks about recreation rights. & 22.5\% & Organized rights-education exposure. \\
+participation & Attends recreational events during festivities often/always. & 71.6\% & High event-based participation. \\
+participation & Organizes or collaborates in activities often/always. & 36.6\% & Lower active contribution and co-production. \\
+participation & Local institutions promote recreational games often/always. & 43.3\% & Moderate perceived institutional activation. \\
+perceived\_\allowbreak value & Traditional games should be protected as intangible heritage. & 85.0\% & Strong cultural safeguarding orientation. \\
+perceived\_\allowbreak value & Authorities recognize games as part of citizens' rights. & 43.3\% & Weaker perceived institutional recognition. \\
+perceived\_\allowbreak value & Games are declining because of insufficient institutional support. & 76.6\% & Strong perceived continuity concern. \\
+\midrule
+\multicolumn{4}{l}{\textit{derived\_\allowbreak contrast records}} \\
+\addlinespace
+derived\_\allowbreak contrast & Constitutional recognition minus knowledge of specific provisions. & 27.5 pp & Symbolic recognition exceeds detailed awareness. \\
+derived\_\allowbreak contrast & Constitutional recognition minus workshop participation. & 40.0 pp & Recognition exceeds organized learning opportunities. \\
+derived\_\allowbreak contrast & Festive-event attendance minus organization/collaboration. & 35.0 pp & Presence exceeds active contribution. \\
+derived\_\allowbreak contrast & Heritage protection minus recognition by authorities. & 41.7 pp & Community valuation exceeds perceived public recognition. \\
+\bottomrule
+\end{tabularx}
+\begin{flushleft}
+\footnotesize Source: selected records from \texttt{RRG\_\allowbreak indicators.csv}, extracted from aggregate response distributions reported by \citet{JativaAguirre2025}. Positive responses combine \emph{agree/strongly agree} or \emph{often/always}, per the source scale. ``pp'' denotes percentage points; contrasts are descriptive, not inferential tests. The full 34-record table, including the seven remaining \texttt{rights\_\allowbreak awareness}/\texttt{perceived\_\allowbreak value} records, three \texttt{statistical\_\allowbreak association} records, three \texttt{group\_\allowbreak comparison} records, and four \texttt{cross\_\allowbreak case} records, is in the deposited CSV file.
+\end{flushleft}
+\end{table}
+
+Table~\ref{tab:inferential} previews the six \texttt{statistical\_\allowbreak association} and \texttt{group\_\allowbreak comparison} records, which additionally carry a reconstructed \texttt{effect\_\allowbreak size\_\allowbreak estimate} and \texttt{effect\_\allowbreak size\_\allowbreak method} value; the reconstruction procedure is documented in Section~\ref{sec:derivedcomputations}.
+
+\begin{table}[H]
+\caption{Preview of \texttt{statistical\_\allowbreak association} and \texttt{group\_\allowbreak comparison} records, with reconstructed effect sizes, as coded in \texttt{RRG\_\allowbreak indicators.csv}.}
+\label{tab:inferential}
+\begin{tabularx}{\linewidth}{L C{2.0cm} C{1.3cm} C{1.9cm} L}
+\toprule
+\textbf{Comparison} & \textbf{Statistic} & \textbf{$p$} & \textbf{Effect size (est.)} & \textbf{Bounded interpretation} \\
+\midrule
+Rights awareness and participation & Spearman $\rho=0.437$ & $<0.001$ & --- (already an effect size) & Positive association; direction and causality undetermined. \\
+Participation and perceived contribution & Spearman $\rho=0.524$ & $<0.001$ & --- (already an effect size) & Largest reported coefficient; no confidence interval available. \\
+Rights awareness and perceived contribution & Spearman $\rho=0.471$ & $<0.001$ & --- (already an effect size) & Positive association; reciprocal or common-cause processes untested. \\
+Sex comparison & Mann--Whitney $U=1421.5$ & 0.125 & $r_{\text{est}}\approx0.14$ & Not statistically significant; small reconstructed effect. \\
+Education level $\times$ perceived contribution & Kruskal--Wallis $H=8.725$ & 0.013 & $\eta^2_{H,\text{est}}\approx0.073$ & Significant omnibus result; specific groups unavailable. \\
+Education level $\times$ rights awareness & Kruskal--Wallis $H=9.111$ & 0.011 & $\eta^2_{H,\text{est}}\approx0.077$ & Significant omnibus result; specific groups unavailable. \\
+\bottomrule
+\end{tabularx}
+\begin{flushleft}
+\footnotesize Source: \citet{JativaAguirre2025} for all statistics and $p$-values ($N=120$). Effect-size columns marked ``est.'' are reconstructed by the present authors (Section~\ref{sec:derivedcomputations}) and are not values from the original analysis.
+\end{flushleft}
+\end{table}
+
+The four \texttt{cross\_\allowbreak case} records summarize, as coded qualitative themes, the recognition--realization or participation-gap pattern reported by each of the four comparison studies; the same four records, together with the Ecuadorian pattern, form the five rows of \texttt{RRG\_\allowbreak cross\_\allowbreak case\_\allowbreak summary.csv} (Table~\ref{tab:comparative}).
+
+\begin{table}[H]
+\caption{Content of \texttt{RRG\_\allowbreak cross\_\allowbreak case\_\allowbreak summary.csv}: one row per source study.}
+\label{tab:comparative}
+\begin{tabularx}{\linewidth}{P{2.6cm}LL}
+\toprule
+\textbf{study\_\allowbreak id (source)} & \textbf{reported\_\allowbreak pattern} & \textbf{related\_\allowbreak proposition} \\
+\midrule
+S1 -- Ecuador \citep{JativaAguirre2025} & General constitutional recognition (62.5\%) exceeds actionable legal knowledge (35.0\%) and workshop participation (22.5\%); heritage valuation (85.0\%) exceeds perceived institutional recognition (43.3\%). & P1, P4 \\
+S2 -- UN member states \citep{PayaRicoBantula2021} & Formal recognition of the child's right to play in national reporting is not consistently matched by structural or implementation measures across the sampled states. & P1, P5 \\
+S3 -- Tanzania \citep{Bigambo2020} & National-level legal and institutional safeguarding of heritage is weakly integrated with community-level practice; institutional and legal weaknesses are reported as persistent barriers. & P4, P5 \\
+S4 -- Malaysia/Indonesia \citep{AbdullRahman2025} & High recognition of traditional games as cultural heritage coexists with low active participation, attributed to limited exposure and space. & P1, P3, P4 \\
+S5 -- Colombia \citep{PoncianoNunez2024} & Sustained, organized community--institutional collaboration (not one-off attendance) is associated with reported behavioral and relational change. & P2, P3 \\
+\bottomrule
+\end{tabularx}
+\begin{flushleft}
+\footnotesize Each row reflects only the published results of its own source, as cited. Patterns are compared narratively in \texttt{RRG\_\allowbreak cross\_\allowbreak case\_\allowbreak summary.csv}; no pooled statistical test was performed across studies, which differ in design, population, and measurement.
+\end{flushleft}
+\end{table}
+
+\section{Methods}
+
+\subsection{Source Identification and Selection}
+
+The Ecuadorian record set is anchored on a single, purposively identified study, \citet{JativaAguirre2025}, which reported a cross-sectional survey of 120 adults associated with community recreational activities in Pichincha, Ecuador. The four comparison studies were identified through targeted literature searches for empirical or documentary studies addressing rights-awareness, participation, or cultural-heritage safeguarding gaps in community or recreational settings outside Ecuador, and were selected because each reports, in some form, a contrast between symbolic recognition or valuation and actionable knowledge, organized participation, or institutional recognition.
+
+We want to be explicit about what this search was not. It was not run against a pre-registered protocol, it did not follow the PRISMA 2020 reporting items \citep{Page2021PRISMA} or the PRISMA extension for scoping reviews \citep{Tricco2018PRISMAScR}, and no attempt was made to screen a comprehensive set of databases for every eligible study. Guidance on choosing between a systematic review and a scoping review notes that the right choice depends on the question being asked \citep{Munn2018Scoping}; ours was closer to compiling a purposive, illustrative comparison set than to mapping a literature exhaustively, so a narrower and more informal search was a defensible fit for the goal, but it is a real limitation that should not be papered over. The resulting \texttt{cross\_case} records should be read as an illustrative, purposively assembled set rather than as a representative sample of all relevant national contexts, and a different search strategy, run by a different team, could easily surface additional studies with a smaller or larger gap. This limitation is carried in the \texttt{extraction\_notes} field and repeated in Section~\ref{sec:limitations}.
+
+\subsection{Extraction and Coding Procedure}
+\label{sec:extraction}
+
+The source questionnaire underlying the Ecuadorian records contained 30 items organized into three ten-item dimensions: (1) knowledge of the constitutional and legal framework; (2) participation in community recreational games; and (3) perceived social and cultural contributions \citep{JativaAguirre2025}. Knowledge and contribution items used five ordered agreement categories, while participation items used five ordered frequency categories. For agreement items, the published percentages for \emph{agree} and \emph{strongly agree} were combined into a single coded value; for frequency items, the categories \emph{often} and \emph{always} were combined. Indicators were selected for coding because they corresponded directly to the \texttt{rights\_\allowbreak awareness}, \texttt{participation}, and \texttt{perceived\_\allowbreak value} domains defined by the framework in Figure~\ref{fig:framework}, not because they were the most favorable or unfavorable results reported in the source.
+
+Two item-design issues in the source instrument are carried into the \texttt{extraction\_\allowbreak notes} field as data-quality flags rather than corrected silently. First, the source study reported a pilot test with 20 people but presented two different overall Cronbach's alpha values in separate sections of the article (0.870 and 0.892); dimension-specific reliability coefficients were not reported. Second, one item placed in the participation dimension was evaluative rather than behavioral (whether recreational activities strengthen coexistence), and one item in the perceived-contribution dimension was negatively worded (whether traditional games are declining due to insufficient institutional support) without the source article stating whether it was reverse-coded. Because these ambiguities could affect any future dimension-level composite built from the raw items, the dataset codes item-level proportions only and does not construct or endorse a composite score.
+
+The four \texttt{cross\_\allowbreak case} records were coded as a single \texttt{qualitative\_\allowbreak theme} value per source: a one-sentence, closely paraphrased (not quoted at length) summary of the recognition--realization or participation-gap pattern reported in that source's own results or discussion section, together with the proposition(s) in Table~\ref{tab:propositions} it most directly supports. No numeric values were extracted from these four sources because none reports directly comparable percentage-type indicators; coding a qualitative theme rather than forcing a numeric value avoids manufacturing false comparability across studies of different design.
+
+\subsection{Derived Computations}
+\label{sec:derivedcomputations}
+
+Four \texttt{derived\_\allowbreak contrast} records were computed by the present authors by subtracting one published Ecuadorian percentage from another: recognition minus specific-provision knowledge ($62.5-35.0=27.5$ pp), recognition minus workshop participation ($62.5-22.5=40.0$ pp), festive-event attendance minus organization/collaboration ($71.6-36.6=35.0$ pp), and heritage-protection support minus perceived institutional recognition ($85.0-43.3=41.7$ pp). These are transparent arithmetic contrasts, not tests of statistical difference, and are labeled as such in \texttt{indicator\_\allowbreak type}.
+
+For the three \texttt{group\_\allowbreak comparison} records, approximate standardized effect sizes were reconstructed from the source article's own already-published test statistic, $p$-value, and total sample size ($N=120$), without access to participant-level data. Reporting a standardized effect size alongside a $p$-value rather than in its place has become standard advice in the methodological literature, on the grounds that significance alone says nothing about magnitude \citep{FritzMorrisRichler2012}; the present dataset follows that advice even where, as here, the effect size has to be approximated after the fact rather than computed from raw scores. For the Mann--Whitney sex comparison, the standardized $z$ implied by the reported two-tailed $p$-value gives a rank-biserial effect size $r_{\text{est}}=z/\sqrt{N}\approx0.14$, small by conventional benchmarks \citep{Cohen1988}. For the two Kruskal--Wallis comparisons, the simplified approximation $\eta^2_{H,\text{est}}\approx H/(N-1)$ gives $\eta^2_{H,\text{est}}\approx0.073$ for perceived contribution and $\eta^2_{H,\text{est}}\approx0.077$ for normative knowledge \citep{Tomczak2014}. This simplified approximation is less precise than the standard epsilon-squared formula because the source article did not report the number of educational-level categories or their group sizes; the \texttt{effect\_\allowbreak size\_\allowbreak method} field states this caveat explicitly for both records, and the reconstructed values should be treated as approximate order-of-magnitude estimates rather than exact effect sizes \citep{Barnett2022}.
+
+\subsection{Provenance, Reuse Boundaries, and Licensing}
+\label{sec:provenance}
+
+Table~\ref{tab:provenance} distinguishes each source publication from the present dataset. No source table, figure, item matrix, or extended textual passage is reproduced or translated in the dataset or in this descriptor; every coded value is a discrete, individually cited fact (a percentage, a test statistic, or a short paraphrased theme), consistent with standard practice for systematic-review data-extraction tables, where compiling and re-tabulating previously published factual statistics with attribution is distinct from reproducing an original work's protected expression. The primary Ecuadorian source is distributed under CC~BY-NC-ND~4.0 \citep{JativaAguirre2025}; the dataset's CC~BY~4.0 license (front matter) therefore covers only the dataset's own structure, coding scheme, derived contrasts, and reconstructed effect sizes, and does not purport to relicense the underlying source publications. Users reusing the \texttt{RRG\_\allowbreak indicators.csv} values in further work should cite both this dataset and the original \texttt{source\_\allowbreak full\_\allowbreak citation}/\texttt{source\_\allowbreak doi} for each record they use.
+
+\begin{table}[H]
+\caption{Relationship between each source publication and the present dataset.}
+\label{tab:provenance}
+\begin{tabularx}{\linewidth}{P{3.15cm}LL}
+\toprule
+\textbf{Element} & \textbf{Source publications} & \textbf{Present dataset} \\
+\midrule
+Primary purpose & Original descriptive, correlational, documentary, or qualitative reporting (five independent studies). & Harmonized, tidy compilation of comparable indicators across the five studies under one coding scheme. \\
+Empirical basis & Original participant-level or documentary data collected by each source's authors. & Published aggregate percentages, test statistics, and qualitative themes; no participant-level data accessed for any source. \\
+Content coded & Complete item distributions, figures, and qualitative narratives (source-specific). & Selected percentage-type indicators, three reported inferential statistics, four derived percentage-point contrasts, and four coded qualitative themes (34 records total). \\
+Claim status & Original empirical or documentary report. & Secondary compilation; not a new dataset of primary observations, not an independent replication, not a translation. \\
+Added value & Initial evidence within each respective national or institutional context. & Cross-study harmonization, machine-readable structure, transparent contrast computation, reconstructed effect sizes, and full source traceability per record. \\
+Material not reproduced & Not applicable. & Full tables, figures, item matrices, or extended passages from any of the five sources. \\
+Attribution rule & Primary empirical or documentary publication. & Every record carries \texttt{source\_\allowbreak full\_\allowbreak citation} and \texttt{source\_\allowbreak doi} (where available); Table~\ref{tab:comparative} and Section~\ref{sec:datadescription} cite each source wherever its evidence is used. \\
+\bottomrule
+\end{tabularx}
+\begin{flushleft}
+\footnotesize Source publications: \citet{JativaAguirre2025,PayaRicoBantula2021,Bigambo2020,AbdullRahman2025,PoncianoNunez2024}. The table is an original comparison prepared for the present dataset.
+\end{flushleft}
+\end{table}
+
+FAIR data principles focus on findability and reuse, but several of the coded indicators describe traditional games and community-held cultural practices, which is the kind of subject matter for which openness and community interest do not always point the same direction. The CARE Principles for Indigenous Data Governance were written for a different setting, Indigenous data specifically, but their core insight travels well beyond that setting: data about a community's cultural practices carry obligations to that community's collective benefit and authority over representation, obligations that a FAIR checklist alone does not capture \citep{Carroll2020CARE}. None of the five source studies concerns Indigenous data in the technical sense the CARE Principles were written for, and the present dataset only carries percentages, test statistics, and short paraphrased themes that were already public in each source publication. Even so, we think it is worth naming the tension rather than assuming FAIR compliance settles every ethical question a cultural-heritage dataset raises.
+
+\subsection{Data Quality, Validation, and Curation Notes}
+
+Arithmetic contrasts (Section~\ref{sec:derivedcomputations}) were independently recomputed from the cited published percentages during preparation of this descriptor and match the values reported in Table~\ref{tab:selectedresults} and in \texttt{RRG\_\allowbreak indicators.csv}. Effect-size reconstructions were computed using the formulas and caveats stated in \texttt{effect\_\allowbreak size\_\allowbreak method} for each record and are not independently verifiable against participant-level data, because none of the five source studies made participant-level data available to the present authors; this is recorded as a dataset-level, not merely a record-level, limitation (Section~\ref{sec:limitations}).
+
+All 34 records were extracted and coded by a single author team without a second, independent coder computing an inter-rater agreement statistic; this is a known limitation relative to data descriptors that report formal inter-coder reliability (Section~\ref{sec:limitations}). To mitigate this, every record's \texttt{extraction\_\allowbreak notes} field documents any coding ambiguity (e.g., the unclear reverse-coding of one Ecuadorian item, or the atypical publication venue of one comparison source, flagged in row 33) so that a future user or replicator can independently audit each value against its cited source. Two Cronbach's alpha values reported inconsistently by the Ecuadorian source, and the evaluative (non-behavioral) item placed within its participation dimension, are flagged as data-quality notes rather than corrected, consistent with the principle that a data descriptor should document, not silently repair, quality issues inherited from a secondary source \citep{Kelly2024,Fleischer2024}.
+
+\subsection{Ethical and Reporting Considerations}
+
+The dataset contains only publicly reported aggregate, non-identifiable information; no new participants were recruited and no individual-level or identifiable records were accessed for any of the five source studies. Ethical approval and informed consent for each source study's original data collection are the responsibility of, and are reported in, the respective source publication. Transparency concerning provenance is integral to the dataset's design: every record is traceable to a cited source, and no complete source table, figure, or extended passage is translated or reproduced (Section~\ref{sec:provenance}).
+
+\section{User Notes}
+\label{sec:usernotes}
+
+\textbf{Testing the propositions.} The dataset's primary intended use is as a benchmark and coding template for future primary-data collection designed to test the five propositions in Table~\ref{tab:propositions}. A harmonized, validated instrument administered across multiple countries, coded using the same \texttt{domain} and \texttt{related\_\allowbreak proposition} scheme, would allow the recognition--realization gap and the moderating role of institutional translation (P5) to be assessed formally rather than through narrative synthesis of heterogeneous published sources. Researchers developing such an instrument should follow established scale-development practice by defining constructs, piloting items, and evaluating dimensionality before treating a set of questions as a validated measure \citep{Boateng2018}. This recommendation is particularly relevant because the Ecuadorian source reported two different reliability values for the same instrument (Section~\ref{sec:extraction}).
+
+\textbf{Interpreting the \texttt{participation} and \texttt{perceived\_value} domains.} Two literatures are worth keeping in mind when reusing these records, because the dataset itself stops short of measuring either directly. The first concerns social cohesion. \texttt{perceived\_value} indicators such as cultural identity, inclusion, and citizen participation sit close to what the social-cohesion literature actually studies--shared belonging, trust, and willingness to cooperate \citep{Chan2006,Schiefer2017,Fonseca2019}--but agreement with a single survey item is not the same as a validated cohesion score, and users should not treat the two as interchangeable. The second concerns participation itself. Research on sport and community physical activity reports plausible pathways from participation to belonging and social connection \citep{Eime2013,Schulenkorf2016,Jaramillo2021}, while more recent reviews are careful to note that these benefits depend on program design, inclusion, and sustained engagement rather than following automatically from attendance \citep{Raw2022,Moustakas2023}. That caveat matters directly for the \texttt{participation} domain: high attendance figures can coexist with barriers that keep certain residents out altogether, including cost, distance, and inflexible scheduling, all of which recur in work on low-income access to municipal recreation \citep{Oncescu2022,Oncescu2024,Oncescu2024Facilitating}. A user who takes the Ecuadorian attendance percentages at face value without reading them against this access literature risks overstating how inclusive the underlying programs actually were.
+
+\textbf{Comparative and teaching use.} Because \texttt{RRG\_\allowbreak indicators.csv} and \texttt{RRG\_\allowbreak cross\_\allowbreak case\_\allowbreak summary.csv} are tidy and machine-readable, they can be loaded directly into \texttt{R} or \texttt{Python} for classroom exercises in socio-legal or public-policy methods, e.g., visualizing the recognition--participation gradient in Table~\ref{tab:selectedresults}, or contrasting reconstructed versus original effect sizes as a worked example of secondary-data effect-size approximation (Section~\ref{sec:derivedcomputations}).
+
+\textbf{Policy-indicator construction.} Table~\ref{tab:policy} illustrates one downstream use: translating the \texttt{domain} categories into an implementation-monitoring agenda for community recreation and cultural-heritage rights. The indicators are illustrative, not a validated instrument; local communities should participate in selecting and interpreting any indicators adapted from this table.
+
+\begin{table}[H]
+\caption{Illustrative use of the dataset's domain structure: a rights-based implementation-monitoring agenda for community recreation.}
+\label{tab:policy}
+\begin{tabularx}{\linewidth}{P{2.75cm}L P{4.15cm}}
+\toprule
+\textbf{Implementation stage} & \textbf{Institutional action and illustrative practices} & \textbf{Illustrative indicators} \\
+\midrule
+Normative clarification & Translate constitutional and statutory mandates into explicit service responsibilities and minimum expectations for access, non-discrimination, continuity, cultural relevance, safeguarding, and inter-institutional coordination. & Published standards; assigned responsibilities; stable budget lines; complaint and response procedures. \\
+Actionable awareness & Connect rights education with practical navigation through plain language, visual formats, schools, neighborhood meetings, community media, and accessible digital channels. & Knowledge of responsible institutions; awareness of schedules and procedures; reach across educational, territorial, and digital-access groups. \\
+Accessible provision & Reduce physical, economic, geographic, informational, and cultural barriers by maintaining public spaces, providing reasonable accommodations, and coordinating transport and schedules. & Territorial coverage; facility accessibility; cost burden; participation and non-participation among relevant groups. \\
+Participation depth & Create pathways from attendance to organization and shared governance through community committees, micro-grants, facilitator development, and co-designed evaluation. & Proportion of activities co-designed; diversity of organizers; volunteer retention; participant influence on decisions. \\
+Living cultural continuity & Support community-led transmission and adaptation through intergenerational practice, documentation with consent, local teaching, and access to materials and spaces. & Frequency of intergenerational activities; active knowledge holders; continuity over time; community-defined cultural relevance. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Recommended citation practice.} Users of individual records should cite both this dataset (for the coding, harmonization, derived contrasts, or reconstructed effect sizes they reuse) and the original \texttt{source\_\allowbreak full\_\allowbreak citation}/\texttt{source\_\allowbreak doi} for the underlying fact (Section~\ref{sec:provenance}).
+
+\subsection*{Known Limitations}
+\label{sec:limitations}
+
+Several limitations should guide reuse of this dataset. First, the four \texttt{cross\_\allowbreak case} records were identified through purposive, non-systematic searching rather than a registered protocol (Section~\ref{sec:extraction}); they illustrate a recurring pattern rather than representing a systematic or exhaustive sample of relevant national contexts. Second, the five source studies differ substantially in design (household survey, documentary analysis of state reports, institutional interviews, student survey, program-staff interviews), population, and measurement, so the \texttt{cross\_\allowbreak case} records must not be pooled into a meta-analytic estimate; no such estimate is provided or implied. Third, the present authors did not access participant-level data for any source and therefore could not independently verify the three reported Spearman coefficients or the two Kruskal--Wallis test statistics against raw responses; the reconstructed effect sizes in \texttt{group\_\allowbreak comparison} records are approximate and lack confidence intervals (Section~\ref{sec:derivedcomputations}). Fourth, all 34 records were coded by a single author team without a second independent coder or a formal inter-rater agreement statistic (Section~\ref{sec:extraction}); users requiring validated inter-coder reliability should treat the \texttt{extraction\_\allowbreak notes} field as a starting point for their own audit rather than as a substitute for independent verification. Fifth, one comparison source (\texttt{S4\_\allowbreak Malaysia\_\allowbreak Indonesia}, row 33) was published in a journal whose stated scope is atypical for its subject matter; the cited findings were confirmed to exist and to match the description coded here, but independent verification is recommended before the record is relied upon in further work. Sixth, the Ecuadorian source's own two inconsistent Cronbach's alpha values and its ambiguously reverse-coded item (Section~\ref{sec:extraction}) limit confidence in any dimension-level composite a user might construct from the raw items; the dataset intentionally provides item-level indicators only. Seventh, every percentage-type record inherits the limitations of the self-reported, cross-sectional survey design behind it: agreement percentages on sensitive or socially desirable topics, such as whether one personally participates in or organizes community activities, are prone to social-desirability bias \citep{Krumpal2023}, and a single cross-sectional wave cannot establish whether awareness precedes participation or the reverse, whatever the correlational pattern in Table~\ref{tab:inferential} might suggest \citep{Maier2023}. Reports of errors or updates to the coding of any record are welcomed via the corresponding author.
+
+% Confirm the CRediT roles below with every author before submission.
+\authorcontributions{Conceptualization, S.J.A., M.V.S. and C.V.S.; methodology, S.J.A., M.V.S. and C.V.S.; data curation, S.J.A., A.A.R. and C.V.S.; validation, S.P.D. and M.V.S.; investigation, S.J.A., A.A.R. and S.T.J.; resources, S.J.A. and C.V.S.; writing---original draft preparation, S.J.A. and C.V.S.; writing---review and editing, S.J.A., A.A.R., S.P.D., S.T.J., M.V.S. and C.V.S.; visualization, C.V.S.; supervision, M.V.S. and C.V.S.; project administration, S.J.A. All authors have read and agreed to the published version of the manuscript.}
+
+\funding{This research received no external funding.}
+
+\institutionalreview{Not applicable. This dataset compiles aggregate, non-identifiable percentages, test statistics, and qualitative themes already published in five independent sources \citep{JativaAguirre2025,PayaRicoBantula2021,Bigambo2020,AbdullRahman2025,PoncianoNunez2024}. It did not involve the recruitment of new participants, any intervention, or access to individual-level records, and therefore did not require separate ethical review by the present authors. Ethical oversight of the original data collection for each source is the responsibility of, and is reported in, the respective source publication.}
+
+\informedconsent{Not applicable. Compiling this dataset involved no new participant contact, no collection of new data, and no access to personally identifiable information. Informed consent for the original Ecuadorian data collection is addressed in \citet{JativaAguirre2025}.}
+
+\dataavailability{The submission package includes \texttt{RRG\_\allowbreak indicators.csv} (34 records), \texttt{RRG\_\allowbreak cross\_\allowbreak case\_\allowbreak summary.csv} (5 records), \texttt{RRG\_\allowbreak data\_\allowbreak dictionary.csv}, validation and analysis scripts, documentation, and the LaTeX source. Each record identifies the originating publication and a persistent source URL. No participant-level data were accessed or deposited. Before publication, the public GitHub release must be archived in Zenodo and the resulting DOI inserted here and in the Dataset statement.}
+
+\supplementary{The following are available as Supplementary Materials with this submission: Table S1: \texttt{RRG\_\allowbreak indicators.csv} (34-record tidy indicator dataset); Table S2: \texttt{RRG\_\allowbreak cross\_\allowbreak case\_\allowbreak summary.csv} (5-record cross-case summary); Table S3: \texttt{RRG\_\allowbreak data\_\allowbreak dictionary.csv} (column-level data dictionary for Tables S1 and S2).}
+
+\acknowledgments{The authors acknowledge the participants, community organizations, and local institutions involved in the original data-collection processes underlying the five studies compiled here. The Ecuadorian empirical source is the article by Sandy Elisa Játiva Aguirre, Nelson Fernando Rojas Barros, and Ronald Xavier Alvarado Palma published in \emph{Retos} in 2025 \citep{JativaAguirre2025}; the comparison records draw on the independently published work of \citet{PayaRicoBantula2021}, \citet{Bigambo2020}, \citet{AbdullRahman2025}, and \citet{PoncianoNunez2024}. Each source publication remains the authoritative record of its own original data or findings.}
+
+\conflictsofinterest{The authors declare no conflicts of interest.}
+
+\abbreviations{The following abbreviations are used in this manuscript:\\
+\noindent\begin{tabular}{@{}ll}
+CRC & Convention on the Rights of the Child\\
+CRPD & Convention on the Rights of Persons with Disabilities\\
+UDHR & Universal Declaration of Human Rights\\
+pp & Percentage points
+\end{tabular}}
+
+\end{paracol}
+
+\reftitle{References}
+\bibliography{references_data}
+
+\end{document}
